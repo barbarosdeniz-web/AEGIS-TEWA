@@ -114,67 +114,7 @@ TRG-JET-04    142 km      28.4          SIPER-B1 (Uzun)      8.71       KILITLEN
 Toplam Karar Suresi (TEWA Dongusu): 24 mikrosaniye (0.024 ms)
 Not: Dost (FRIEND) ve sivil hedefler IFF filtrelemesi ile angajman disi birakildi.
 ```
-====================================================================================
-       AEGIS-TEWA | YOGUN SALDIRI (SATURATION ATTACK - 50 HEDEF) SIMULASYONU        
-====================================================================================
-HEDEF KODU    MESAFE      TEHDIT SKORU  ATANAN BATARYA      DURUM
-------------------------------------------------------------------------------------
-TRG-BAL-219   13 km       93.3          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-201   25 km       91.9          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-236   46 km       89.7          SIPER-B1 (Uzun)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-228   31 km       89.4          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-223   49 km       86.1          SIPER-B1 (Uzun)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-210   5 km        86.1          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-239   54 km       81.9          SIPER-B1 (Uzun)     KILITLENDI - ATIS ONAYLI
-TRG-CRS-242   7 km        80.5          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-CRS-241   8 km        80.1          HISAR-O+ (Orta)     KILITLENDI - ATIS ONAYLI
-TRG-CRS-238   26 km       79.6          SIPER-B1 (Uzun)     KILITLENDI - ATIS ONAYLI
-TRG-BAL-216   76 km       79.2          SIPER-B1 (Uzun)     KILITLENDI - ATIS ONAYLI
-TRG-JET-243   23 km       77.6          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-217   41 km       74.2          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-233   29 km       71.7          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-249   35 km       71.4          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-207   31 km       71.4          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-213   76 km       71.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-212   58 km       71.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-204   90 km       71.0          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-247   48 km       70.3          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-234   20 km       69.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-211   20 km       67.5          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-BAL-222   95 km       65.9          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-237   34 km       65.2          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-202   23 km       64.9          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-206   141 km      62.9          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-246   59 km       61.2          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-231   44 km       59.4          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-232   44 km       59.4          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-248   49 km       55.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-BAL-220   44 km       55.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-221   106 km      54.8          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-224   97 km       54.8          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-218   89 km       53.6          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-226   105 km      53.5          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-244   87 km       51.1          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-229   75 km       50.3          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-227   77 km       48.5          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-205   44 km       40.8          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-CRS-225   70 km       39.7          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-208   125 km      36.9          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-200   29 km       35.0          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-235   35 km       34.3          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-JET-240   101 km      33.9          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-214   122 km      30.6          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-230   79 km       29.0          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-215   87 km       28.0          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-TRG-UAV-245   106 km      25.8          YOK                 ATAMA BASARISIZ (Menzil Disi / Muhimmat Yetersiz)
-------------------------------------------------------------------------------------
-Toplam Dusman Tehdit Sayisi : 48 (Dost/Sivil hedefler filtrelendi)
-Angaje Olunan (Kilitlenen)  : 11 hedef
-Atama Basarisiz (Sizan)     : 37 hedef (Muhimmat tukenmesi / menzil disi)
-TEWA Karar Suresi (50 Hedef): 90 mikrosaniye (0.1 ms)
-====================================================================================
 
----
 
 ## 🔮 Gelecek Geliştirmeler (Roadmap)
 
