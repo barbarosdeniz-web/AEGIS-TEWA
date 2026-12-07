@@ -1,0 +1,9 @@
+# Derleme çıktıları ve çalıştırılabilir dosyalar
+build/
+*.exe
+*.o
+*.out
+
+# IDE ayarları
+.vscode/
+.idea/
